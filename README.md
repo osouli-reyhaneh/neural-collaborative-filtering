@@ -69,5 +69,5 @@ Key Training Hyperparameters:
 ---
 
 ## Author
-- Reyhaneh Osoli — Ph.D. Student in Software Engineering
+- Reyhaneh Osouli — Ph.D. Student in Software Engineering
 - GitHub: https://github.com/osouli-reyhaneh
